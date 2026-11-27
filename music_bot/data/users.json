@@ -1,1 +1,10 @@
-{"user1": "password1", "user2": "password2", "manisha": "1234", "new": "mani", "preeti": "12345", "fiza": "1234", "fiza shiledar": "1234"}
+{
+  "user1": "password1",
+  "user2": "password2",
+  "manisha": "1234",
+  "new": "mani",
+  "preeti": "12345",
+  "fiza": "1234",
+  "fiza shiledar": "1234",
+  "Fiza": "123456"
+}
